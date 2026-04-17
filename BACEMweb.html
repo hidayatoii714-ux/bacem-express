@@ -1,0 +1,284 @@
+ <!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Bacem Express</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #f5e6d3, #e6ccb2);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('Gemini_Generated_Image_k3vq2ck3vq2ck3vq.png') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+.hero-text { position: relative; z-index: 2; }
+
+/* MENU CARD */
+.menu-card {
+    border-radius: 15px;
+    padding: 15px;
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+/* FIX GAMBAR MENU */
+.menu-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* NAV */
+.navbar { position: sticky; top: 0; z-index: 1000; }
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow">
+<div class="container">
+<a class="navbar-brand fw-bold">Bacem Express</a>
+
+<ul class="navbar-nav ms-auto d-flex flex-row gap-3">
+<li><a class="nav-link" href="#home">Home</a></li>
+<li><a class="nav-link" href="#tentang">Tentang</a></li>
+<li><a class="nav-link" href="#menu">Menu</a></li>
+<li><a class="nav-link" href="#order">Order</a></li>
+<li><a class="nav-link" href="#kontak">Kontak</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-text">
+<h1 class="display-4 fw-bold">Bacem Express</h1>
+<p>Makanan Tradisional Angkringan & Baceman 🍢</p>
+</div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang" class="p-5 text-center bg-light">
+<div class="container">
+<h2>Tentang Kami</h2>
+<p>Bacem Express menghadirkan kuliner angkringan lengkap dengan cita rasa autentik, murah, dan berkualitas.</p>
+</div>
+</section>
+
+<!-- MENU FULL (SUDAH FIX GAMBAR) -->
+<section id="menu" class="p-5">
+<div class="container">
+
+<h2 class="text-center mb-5">Menu Lengkap</h2>
+
+<div class="row g-4">
+
+<!-- BACEM -->
+<div class="col-md-3">
+<div class="menu-card">
+<img src="ayam-goreng-bacem-foto-resep-utama (1).jpg" class="menu-img">
+<h5>Ayam Bacem</h5>
+<p>Rp 12.000</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="menu-card">
+<img src="Tahu.jpg" class="menu-img">
+<h5>Tahu Bacem</h5>
+<p>Rp 5.000</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="menu-card">
+<img src="Ayam.jpg" class="menu-img">
+<h5>Tempe Bacem</h5>
+<p>Rp 5.000</p>
+</div>
+</div>
+
+<!-- SATE -->
+<div class="col-md-3">
+<div class="menu-card">
+<img src="images.jpg" class="menu-img">
+<h5>Sate Usus</h5>
+<p>Rp 3.000</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="menu-card">
+<img src="Sate_Ati_Ampela.jpg" class="menu-img">
+<h5>Sate Ati Ampela</h5>
+<p>Rp 4.000</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="menu-card">
+<img src="images (1).jpg" class="menu-img">
+<h5>Sate Telur Puyuh</h5>
+<p>Rp 4.000</p>
+</div>
+</div>
+
+<!-- NASI -->
+<div class="col-md-3">
+<div class="menu-card">
+<img src="nasku.jpg" class="menu-img">
+<h5>Nasi Kucing</h5>
+<p>Rp 5.000</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="menu-card">
+<img src="magelangan.jpg" class="menu-img">
+<h5>Magelangan</h5>
+<p>Rp 12.000</p>
+</div>
+</div>
+
+<!-- MINUMAN -->
+<div class="col-md-3">
+<div class="menu-card">
+<img src="1dac0c9e-019f-4134-8f36-524fe5bb7a43.jpg" class="menu-img">
+<h5>Es Teh</h5>
+<p>Rp 3.000</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="menu-card">
+<img src="223233_287450_kopi_bes.jpg" class="menu-img">
+<h5>Kopi Hitam</h5>
+<p>Rp 4.000</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ORDER -->
+<section id="order" class="p-5 bg-light">
+<div class="container">
+
+<h2 class="text-center mb-4">Form Order</h2>
+
+<form onsubmit="kirimWA(); return false;">
+
+<input type="text" id="nama" class="form-control mb-3" placeholder="Nama" required>
+
+<select id="menu" class="form-control mb-3">
+<option>Ayam Bacem</option>
+<option>Tahu Bacem</option>
+<option>Sate Usus</option>
+<option>Nasi Kucing</option>
+<option>Kopi Hitam</option>
+</select>
+
+<input type="number" id="jumlah" class="form-control mb-3" value="1">
+
+<input type="text" id="total" class="form-control mb-3" placeholder="Total" readonly>
+
+<textarea id="pesan" class="form-control mb-3" placeholder="Pesan tambahan"></textarea>
+
+<button class="btn btn-success w-100">Kirim Order</button>
+
+</form>
+
+</div>
+</section>
+
+<!-- KONTAK + MAP -->
+<section id="kontak" class="p-5 bg-white text-center">
+<div class="container">
+
+<h2>Kontak Kami</h2>
+<p>📍 Sumberanyar, Paiton, Probolinggo</p>
+<p>📞 082229906437</p>
+
+<iframe
+src="https://www.google.com/maps?q=Sumberanyar+Paiton+Probolinggo&output=embed"
+width="100%"
+height="300"
+style="border:0; border-radius:10px;"
+loading="lazy">
+</iframe>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-4">
+Bacem Express © 2026
+</footer>
+
+<script>
+const harga = {
+    "Ayam Bacem": 12000,
+    "Tahu Bacem": 5000,
+    "Sate Usus": 3000,
+    "Nasi Kucing": 5000,
+    "Kopi Hitam": 4000
+};
+
+function hitungTotal(){
+    let menu = document.getElementById("menu").value;
+    let jumlah = document.getElementById("jumlah").value;
+    document.getElementById("total").value = "Rp " + (harga[menu] * jumlah);
+}
+
+document.getElementById("menu").addEventListener("change", hitungTotal);
+document.getElementById("jumlah").addEventListener("input", hitungTotal);
+
+function kirimWA(){
+    let nama = document.getElementById("nama").value;
+    let menu = document.getElementById("menu").value;
+    let jumlah = document.getElementById("jumlah").value;
+
+    let url = "https://wa.me/6282229906437?text="
+    + "Nama: " + nama + "%0A"
+    + "Menu: " + menu + "%0A"
+    + "Jumlah: " + jumlah;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
